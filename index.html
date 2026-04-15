@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Devon Restaurant Kandy | Asian Cuisine | Captain's Table</title>
+  <meta name="description" content="Devon Restaurant in Kandy offers authentic Sri Lankan, Indian & Chinese cuisine. Dine-in, takeaway & delivery. Rs 1,000–2,000. Open until 10 PM.">
+  <meta name="keywords" content="Devon Restaurant Kandy, Asian restaurant Kandy, Captain's Table Kandy, Sri Lankan food Kandy, Indian Chinese restaurant">
+  <meta property="og:title" content="Devon Restaurant Kandy | Asian Cuisine | Captain's Table">
+  <meta property="og:description" content="Devon Restaurant in Kandy offers authentic Sri Lankan, Indian & Chinese cuisine. Dine-in, takeaway & delivery. Rs 1,000–2,000. Open until 10 PM.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://devonrestaurant.lk">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://devonrestaurant.lk">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#8B1E0B">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Devon Restaurant",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No.11 Sri Dalada Veediya",
+      "addressLocality": "Kandy",
+      "postalCode": "20000",
+      "addressCountry": "LK"
+    },
+    "telephone": "+94812224537",
+    "priceRange": "Rs 1,000–Rs 2,000",
+    "servesCuisine": ["Sri Lankan", "Indian", "Chinese"],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "3.9",
+      "reviewCount": "2296"
+    },
+    "openingHours": "Mo-Su 06:00-22:00"
+  }
+  </script>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+    :root {
+      --primary: #8B1E0B; /* Deep Burgundy */
+      --primary-hover: #6A1708;
+      --secondary: #D4AF37; /* Elegant Gold */
+      --dark: #1A1A1A;
+      --light: #FFFFFF;
+      --surface: #F9F9F9;
+      --text-main: #333333;
+      --text-muted: #666666;
+      --border: #EAEAEA;
+      --transition: all 0.3s ease;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Lato', sans-serif;
+      background-color: var(--light);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    h1, h2, h3, h4, h5, h6, .logo {
+      font-family: 'Playfair Display', serif;
+      color: var(--dark);
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Typography */
+    h1 { font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1.1; margin-bottom: 1rem; color: var(--light); }
+    h2 { font-size: clamp(2rem, 4vw, 2.5rem); margin-bottom: 1.5rem; text-align: center; position: relative; padding-bottom: 1rem; }
+    h2::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 2px;
+      background-color: var(--primary);
+    }
+    h3 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+    p { margin-bottom: 1rem; color: var(--text-muted); }
+    
+    /* Buttons */
+    .btn {
+      display: inline-block;
+      padding: 0.8rem 2rem;
+      border-radius: 4px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: var(--transition);
+      text-align: center;
+      border: 2px solid transparent;
+      font-family: 'Lato', sans-serif;
+    }
+    .btn-primary {
+      background-color: var(--primary);
+      color: #FFFFFF !important;
+    }
+    .btn-primary:hover {
+      background-color: var(--primary-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(139, 30, 11, 0.2);
+    }
+    .btn-outline {
+      background-color: transparent;
+      border-color: var(--light);
+      color: var(--light);
+    }
+    .btn-outline:hover {
+      background-color: var(--light);
+      color: var(--dark);
+      transform: translateY(-2px);
+    }
+    .btn-outline-dark {
+      background-color: transparent;
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+    .btn-outline-dark:hover {
+      background-color: var(--primary);
+      color: var(--light);
+    }
+
+    /* Layout */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+    section {
+      padding: 6rem 0;
+    }
+    .bg-surface {
+      background-color: var(--surface);
+    }
+
+    /* Animations */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Header */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background-color: rgba(255, 255, 255, 0.98);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      transition: var(--transition);
+    }
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 80px;
+    }
+    .logo {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: 1px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      align-items: center;
+    }
+    .nav-links a {
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-main);
+      transition: var(--transition);
+    }
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      color: var(--text-main);
+      font-size: 1.5rem;
+      cursor: pointer;
+      padding: 0.5rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+      background: linear-gradient(rgba(26, 26, 26, 0.75), rgba(26, 26, 26, 0.85)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat, var(--dark);
+      padding-top: 80px;
+    }
+    .hero-content {
+      max-width: 800px;
+      position: relative;
+      z-index: 1;
+    }
+    .hero-subtitle {
+      font-size: 1.2rem;
+      margin-bottom: 2.5rem;
+      color: var(--border);
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+    }
+    .hero-buttons {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      margin-bottom: 3rem;
+    }
+    .floating-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 0.5rem 1.5rem;
+      border-radius: 50px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 0.9rem;
+      color: var(--light);
+      backdrop-filter: blur(5px);
+      margin-bottom: 2rem;
+    }
+
+    /* About Section */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .about-text h2 {
+      text-align: left;
+    }
+    .about-text h2::after {
+      left: 0;
+      transform: none;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+    .stat-card {
+      background: var(--light);
+      padding: 2rem 1.5rem;
+      border-radius: 8px;
+      text-align: center;
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+      transition: var(--transition);
+    }
+    .stat-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+      border-color: var(--primary);
+    }
+    .stat-icon {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: var(--primary);
+    }
+    .stat-text {
+      font-weight: 700;
+      color: var(--text-main);
+      font-size: 1.1rem;
+    }
+    .stat-label {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-top: 0.5rem;
+    }
+
+    /* Menu Section */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+      margin-bottom: 3rem;
+    }
+    .menu-card {
+      background: var(--light);
+      border-radius: 8px;
+      padding: 1.5rem;
+      border: 1px solid var(--border);
+      transition: var(--transition);
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+    .menu-card:hover {
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+      border-color: var(--primary);
+    }
+    .menu-image {
+      width: 80px;
+      height: 80px;
+      border-radius: 8px;
+      object-fit: cover;
+      flex-shrink: 0;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .menu-content {
+      flex-grow: 1;
+    }
+    .menu-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 0.5rem;
+      border-bottom: 1px dashed var(--border);
+      padding-bottom: 0.5rem;
+    }
+    .menu-header h3 {
+      font-size: 1.1rem;
+      margin: 0;
+      color: var(--dark);
+    }
+    .menu-price {
+      color: var(--primary);
+      font-weight: 700;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+    }
+    .menu-desc {
+      font-size: 0.9rem;
+      margin: 0;
+    }
+
+    /* Captain's Table */
+    .captains-table {
+      background: linear-gradient(rgba(26, 26, 26, 0.85), rgba(26, 26, 26, 0.9)), url('https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=1920&q=80') center/cover fixed, var(--dark);
+      text-align: center;
+      padding: 8rem 1.5rem;
+      color: var(--light);
+    }
+    .captains-table h2 {
+      color: var(--secondary);
+    }
+    .captains-table h2::after {
+      background-color: var(--secondary);
+    }
+    .captains-content {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .captains-content p {
+      color: var(--border);
+      font-size: 1.1rem;
+      margin-bottom: 2.5rem;
+    }
+
+    /* Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+    .gallery-item {
+      aspect-ratio: 4/3;
+      border-radius: 8px;
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      transition: var(--transition);
+    }
+    .gallery-item:hover {
+      transform: scale(1.02);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+      border-color: var(--primary);
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    .gallery-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(139, 30, 11, 0.85);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: var(--transition);
+    }
+    .gallery-item:hover img {
+      transform: scale(1.1);
+    }
+    .gallery-item:hover .gallery-overlay {
+      opacity: 1;
+    }
+    .gallery-caption {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      color: var(--light);
+      font-weight: 700;
+      transform: translateY(20px);
+      transition: var(--transition);
+    }
+    .gallery-item:hover .gallery-caption {
+      transform: translateY(0);
+    }
+
+    /* Reviews */
+    .reviews-header {
+      text-align: center;
+      margin-bottom: 4rem;
+    }
+    .rating-large {
+      font-size: 4rem;
+      font-family: 'Playfair Display', serif;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      margin-bottom: 0.5rem;
+    }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-bottom: 3rem;
+    }
+    .review-card {
+      background: var(--light);
+      padding: 2.5rem 2rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+      position: relative;
+    }
+    .review-card::before {
+      content: '"';
+      position: absolute;
+      top: 1rem;
+      left: 1.5rem;
+      font-size: 4rem;
+      font-family: 'Playfair Display', serif;
+      color: var(--surface);
+      line-height: 1;
+      z-index: 0;
+    }
+    .review-stars {
+      color: var(--secondary);
+      margin-bottom: 1rem;
+      position: relative;
+      z-index: 1;
+    }
+    .review-text {
+      font-style: italic;
+      margin-bottom: 1.5rem;
+      position: relative;
+      z-index: 1;
+      color: var(--text-main);
+    }
+    .review-author {
+      font-weight: 700;
+      color: var(--primary);
+      font-family: 'Playfair Display', serif;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      margin-top: 3rem;
+    }
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.5rem;
+    }
+    .contact-icon {
+      font-size: 1.5rem;
+      color: var(--primary);
+      background: var(--light);
+      width: 50px;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      flex-shrink: 0;
+    }
+    .contact-item h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.25rem;
+    }
+    .map-container {
+      border-radius: 8px;
+      overflow: hidden;
+      height: 100%;
+      min-height: 400px;
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+    .map-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--dark);
+      color: var(--light);
+      padding: 5rem 0 2rem;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 3rem;
+      margin-bottom: 4rem;
+    }
+    .footer-col h4 {
+      margin-bottom: 1.5rem;
+      color: var(--secondary);
+      font-family: 'Lato', sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: 0.9rem;
+    }
+    .footer-col .logo {
+      color: var(--light);
+      margin-bottom: 1rem;
+    }
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+    .footer-links a {
+      color: var(--border);
+      transition: var(--transition);
+    }
+    .footer-links a:hover {
+      color: var(--secondary);
+      padding-left: 5px;
+    }
+    .social-icons {
+      display: flex;
+      gap: 1rem;
+    }
+    .social-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+      font-weight: bold;
+      color: var(--light);
+    }
+    .social-icon:hover {
+      background: var(--primary);
+      transform: translateY(-3px);
+    }
+    .footer-bottom {
+      text-align: center;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      color: var(--border);
+      font-size: 0.9rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .about-grid, .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+      .map-container {
+        min-height: 300px;
+      }
+    }
+    @media (max-width: 768px) {
+      .nav-links {
+        position: fixed;
+        top: 80px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 80px);
+        background: rgba(255, 255, 255, 0.98);
+        flex-direction: column;
+        justify-content: center;
+        transition: var(--transition);
+      }
+      .nav-links.active {
+        left: 0;
+      }
+      .hamburger {
+        display: block;
+      }
+      .hero-buttons {
+        flex-direction: column;
+      }
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
+      section {
+        padding: 4rem 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-container">
+      <a href="#" class="logo">Devon</a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact" class="btn btn-primary">Reserve a Table</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-content fade-in">
+        <div class="floating-badge">
+          ⭐ 3.9 — 2,296 Reviews on Google
+        </div>
+        <h1>A Taste of Asia in the Heart of Kandy</h1>
+        <p class="hero-subtitle">Authentic Sri Lankan, Indian & Chinese cuisine since decades</p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary">View Menu</a>
+          <a href="https://wa.me/94812224537" target="_blank" class="btn btn-outline" rel="noopener noreferrer">Order Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="container">
+      <div class="about-grid fade-in">
+        <article class="about-text">
+          <h2>A Kandy Tradition</h2>
+          <p>Located in the vibrant center of Kandy on Sri Dalada Veediya, Devon Restaurant has been a beloved dining destination for decades. We pride ourselves on serving an extensive menu of authentic Sri Lankan, Indian, and Chinese dishes.</p>
+          <p>Whether you're looking for a quick takeaway, a family dinner, or a refined experience in our premium <strong>Captain's Table</strong> dining section, we offer warm hospitality, affordable prices, and unforgettable flavors.</p>
+        </article>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon" aria-hidden="true">⭐</div>
+            <div class="stat-text">2,296+</div>
+            <div class="stat-label">Google Reviews</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon" aria-hidden="true">🍽️</div>
+            <div class="stat-text">Rs 1,000–2,000</div>
+            <div class="stat-label">Per Person</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon" aria-hidden="true">🛵</div>
+            <div class="stat-text">Dine-in & Delivery</div>
+            <div class="stat-label">Full Service</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon" aria-hidden="true">🕒</div>
+            <div class="stat-text">Open Daily</div>
+            <div class="stat-label">Until 10 PM</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="bg-surface">
+      <div class="container fade-in">
+        <h2>Our Favourites</h2>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=200&q=80" alt="Egg Fried Rice" class="menu-image" referrerPolicy="no-referrer">
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3>Egg Fried Rice</h3>
+                <span class="menu-price">Rs 1,200</span>
+              </div>
+              <p class="menu-desc">Classic wok-tossed rice with egg, vegetables, and light soy sauce.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=200&q=80" alt="Chicken Biriyani" class="menu-image" referrerPolicy="no-referrer">
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3>Chicken Biriyani</h3>
+                <span class="menu-price">Rs 1,500</span>
+              </div>
+              <p class="menu-desc">Aromatic basmati rice cooked with tender chicken and rich Indian spices.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <img src="https://images.unsplash.com/photo-1625398407796-a29b061100f4?auto=format&fit=crop&w=200&q=80" alt="Kottu Roti" class="menu-image" referrerPolicy="no-referrer">
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3>Kottu Roti</h3>
+                <span class="menu-price">Rs 1,300</span>
+              </div>
+              <p class="menu-desc">Sri Lankan street food classic: chopped flatbread stir-fried with meat and veggies.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=200&q=80" alt="Garlic Naan" class="menu-image" referrerPolicy="no-referrer">
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3>Garlic Naan</h3>
+                <span class="menu-price">Rs 400</span>
+              </div>
+              <p class="menu-desc">Soft, fluffy Indian bread baked in a tandoor, brushed with garlic butter.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=200&q=80" alt="Chicken Soup" class="menu-image" referrerPolicy="no-referrer">
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3>Chicken Soup</h3>
+                <span class="menu-price">Rs 800</span>
+              </div>
+              <p class="menu-desc">Warm, comforting broth with shredded chicken and sweet corn.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=200&q=80" alt="Chocolate Cake" class="menu-image" referrerPolicy="no-referrer">
+            <div class="menu-content">
+              <div class="menu-header">
+                <h3>Chocolate Cake</h3>
+                <span class="menu-price">Rs 600</span>
+              </div>
+              <p class="menu-desc">Rich, moist chocolate sponge layered with decadent chocolate frosting.</p>
+            </div>
+          </article>
+        </div>
+        <div style="text-align: center;">
+          <a href="#menu" class="btn btn-outline-dark">See Full Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Captain's Table -->
+    <section class="captains-table fade-in">
+      <div class="container">
+        <div class="captains-content">
+          <h2>The Captain's Table</h2>
+          <p>A refined dining experience within Devon — perfect for special occasions, group meals, and enjoying Indian & Chinese cuisine in an elegant, remodeled ambiance.</p>
+          <a href="#contact" class="btn btn-primary">Reserve the Captain's Table</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="container">
+      <div class="fade-in">
+        <h2>Gallery</h2>
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=600&q=80" alt="Chicken Biryani" referrerPolicy="no-referrer">
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Chicken Biryani</span>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=600&q=80" alt="Fried Rice" referrerPolicy="no-referrer">
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Fried Rice</span>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80" alt="Chocolate Cake" referrerPolicy="no-referrer">
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Chocolate Cake</span>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80" alt="Garlic Naan" referrerPolicy="no-referrer">
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Garlic Naan</span>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=600&q=80" alt="Chicken Soup" referrerPolicy="no-referrer">
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Chicken Soup</span>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1625398407796-a29b061100f4?auto=format&fit=crop&w=600&q=80" alt="Kottu Roti" referrerPolicy="no-referrer">
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Kottu Roti</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="bg-surface">
+      <div class="container fade-in">
+        <div class="reviews-header">
+          <h2>What Our Guests Say</h2>
+          <div class="rating-large">
+            3.9 <span aria-hidden="true" style="font-size: 2rem;">⭐</span>
+          </div>
+          <p>Based on 2,296 Google Reviews</p>
+        </div>
+        
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">⭐⭐⭐⭐⭐</div>
+            <p class="review-text">"Lovely dining at Captain's Table. Warm atmosphere, perfect place to relax and enjoy a good meal."</p>
+            <p class="review-author">— Risini M.</p>
+          </article>
+          <article class="review-card">
+            <div class="review-stars" aria-label="4 out of 5 stars">⭐⭐⭐⭐</div>
+            <p class="review-text">"Conveniently located in Kandy city. Friendly service, delicious food."</p>
+            <p class="review-author">— Hasanka S.</p>
+          </article>
+          <article class="review-card">
+            <div class="review-stars" aria-label="4 out of 5 stars">⭐⭐⭐⭐</div>
+            <p class="review-text">"After the remodeling, it's a very good place. Affordable prices, great food, been open for a long time."</p>
+            <p class="review-author">— Shehan W.</p>
+          </article>
+        </div>
+        
+        <div style="text-align: center;">
+          <a href="#" class="btn btn-outline-dark">Read All Reviews on Google</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Contact Section -->
+    <section id="contact" class="container">
+      <div class="fade-in">
+        <h2>Visit Us</h2>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">📍</div>
+              <div>
+                <h3>Location</h3>
+                <p>No.11 Sri Dalada Veediya<br>Kandy 20000, Sri Lanka</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">📞</div>
+              <div>
+                <h3>Phone</h3>
+                <p>0812 224 537</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">🕒</div>
+              <div>
+                <h3>Hours</h3>
+                <p>Open Daily<br>6:00 AM – 10:00 PM</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">🛵</div>
+              <div>
+                <h3>Services</h3>
+                <p>Dine-in · Takeaway · Delivery</p>
+              </div>
+            </div>
+            <div style="margin-top: 1rem;">
+              <a href="https://wa.me/94812224537" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%;">Message on WhatsApp</a>
+            </div>
+          </div>
+          
+          <div class="map-container">
+            <iframe 
+              src="https://www.openstreetmap.org/export/embed.html?bbox=80.634,7.293,80.638,7.297&layer=mapnik" 
+              title="Map showing Devon Restaurant location"
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3 class="logo">Devon</h3>
+          <p style="font-size: 0.9rem; color: var(--border);">A Taste of Asia in the Heart of Kandy. Authentic Sri Lankan, Indian & Chinese cuisine.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#reviews">Reviews</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-links">
+            <a href="#contact">Reservations</a>
+            <a href="#contact">Location</a>
+            <a href="https://wa.me/94812224537">WhatsApp</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Follow Us</h4>
+          <div class="social-icons">
+            <a href="#" class="social-icon" aria-label="Facebook">F</a>
+            <a href="#" class="social-icon" aria-label="Instagram">I</a>
+            <a href="#" class="social-icon" aria-label="TripAdvisor">T</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Devon Restaurant, Kandy. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Mobile Menu Toggle
+      const hamburger = document.getElementById('hamburger');
+      const navLinks = document.getElementById('navLinks');
+      const navItems = navLinks.querySelectorAll('a');
+
+      hamburger.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+        const isExpanded = hamburger.getAttribute('aria-expanded') === 'true';
+        hamburger.setAttribute('aria-expanded', !isExpanded);
+        hamburger.innerHTML = isExpanded ? '☰' : '✕';
+      });
+
+      // Close mobile menu when a link is clicked
+      navItems.forEach(item => {
+        item.addEventListener('click', () => {
+          navLinks.classList.remove('active');
+          hamburger.setAttribute('aria-expanded', 'false');
+          hamburger.innerHTML = '☰';
+        });
+      });
+
+      // Intersection Observer for Fade-in Animations
+      const fadeElements = document.querySelectorAll('.fade-in');
+      
+      const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.15
+      };
+
+      const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      fadeElements.forEach(element => {
+        observer.observe(element);
+      });
+    });
+  </script>
+</body>
+</html>
